@@ -23,8 +23,8 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Competing", // required by Discord API, not shown in the client
-        state: "Listening",     // this is what people actually see
+        name: "𝙻𝙾𝚂_𝚉𝙴𝚃𝙰𝚂 💀‼", // required by Discord API, not shown in the client
+        state: "©️ GMC NDRANGHETA ™️",     // this is what people actually see
         type: 2,               // Custom
       },
     ],
